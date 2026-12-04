@@ -43,10 +43,10 @@ const CalendarSelector = () => {
 					<option
 						key={c.code}
 						value={c.code}
-						disabled={
-							c.code === "ROMAN_1960" ||
-							c.code === "ROMAN_1960_FRANCE"
-						}
+						// disabled={
+						// 	c.code === "ROMAN_1960" ||
+						// 	c.code === "ROMAN_1960_FRANCE"
+						// }
 					>
 						{"\u00A0\u00A0".repeat(c.depth)}
 						{c.depth > 0 ? "↳ " : ""}
