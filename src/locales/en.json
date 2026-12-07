@@ -90,8 +90,8 @@
 		"noCalendar": "No Calendar Available",
 		"loadingCalendars": "Loading Calendars...",
 		"loadingError": "Error Loading Calendars",
-		"warning": "Warning: The 1960 calendar is still under development, and some celebrations may be missing or incorrectly displayed. Please use it with caution.",
-		"warning2": "If you have any doubts, I invite you to consult:",
+		"warning": "Warning: The 1960 calendar is still under development, and some celebrations are missing or incorrectly displayed.",
+		"warning2": "Until it is complete, I recommend checking against:",
 		"info": "The liturgical calendar is a system that organizes the celebration of feasts, saints, and liturgical seasons throughout the year. Different regions and traditions may have variations in their calendars, reflecting local customs and historical developments."
 	},
 

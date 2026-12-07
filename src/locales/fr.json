@@ -90,8 +90,8 @@
 		"noCalendar": "Aucun calendrier disponible",
 		"loadingCalendars": "Chargement des calendriers...",
 		"loadingError": "Erreur lors du chargement des calendriers",
-		"warning": "Attention : Le calendrier de 1960 est encore en construction, certaines célébrations peuvent être manquantes ou mal affichées. Veuillez l'utiliser avec prudence.",
-		"warning2": "En cas de doute, je vous invite à consulter :",
+		"warning": "Le calendrier de 1960 est encore en construction : certaines célébrations sont manquantes ou mal affichées.",
+		"warning2": "Pour une référence absolue, je vous invite à consulter :",
 		"info": "Le calendrier liturgique est un système qui organise la célébration des fêtes, des saints et des saisons liturgiques tout au long de l'année. Différentes régions et traditions peuvent avoir des variations dans leurs calendriers, reflétant les coutumes locales et les développements historiques."
 	},
 
