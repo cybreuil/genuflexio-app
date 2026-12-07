@@ -91,7 +91,10 @@
 		"genericName": "Calendarium Liturgicum",
 		"noCalendar": "Nullum calendarium praesto",
 		"loadingCalendars": "Onus calendariorum...",
-		"loadingError": "Error in calendariis onerandis"
+		"loadingError": "Error in calendariis onerandis",
+		"warning": "Monitio: Calendarium anni 1960 adhuc elaboratur, et nonnullae celebrationes deesse aut incorrecte ostendi possunt. Quaeso id cum cautela adhibe.",
+		"warning2": "Si dubitationes habes, te invito consulere:",
+		"info": "Calendarium liturgicum est systema quod celebrationem festorum, sanctorum, et temporum liturgicorum per annum ordinat. Diversae regiones et traditiones variationes in calendariis habere possunt, quae consuetudines locales et progressiones historicas reflectunt."
 	},
 
 	"secondaryCelebrations": {

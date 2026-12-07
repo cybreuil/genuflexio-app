@@ -54,6 +54,17 @@ const CalendarSelector = () => {
 					</option>
 				))}
 			</select>
+			<span className="panel__info">{t("calendars.info")}</span>
+			<span className="panel__error">{t("calendars.warning")}</span>
+			<span className="panel__error">{t("calendars.warning2")}</span>
+			<a
+				className="panel__link"
+				href="https://www.divinumofficium.com"
+				target="_blank"
+				rel="noopener noreferrer"
+			>
+				Divinum Officium
+			</a>
 		</div>
 	);
 };
