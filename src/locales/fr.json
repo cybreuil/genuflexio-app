@@ -67,6 +67,7 @@
 		"noSaint": "Aucun saint associé à cette célébration.",
 		"loadingError": "Erreur lors du chargement de la célébration.",
 		"noDescription": "Aucune description particulière n'est prévue pour cette célébration. Il s'agit d'un dimanche du Temps ordinaire ou d'un jour de férie, sans commémoration ni particularité liturgique spécifique.",
+		"noDescription1960": "Aucune description n'est encore disponible pour cette célébration : le calendrier de 1960 est en cours de rédaction. Il peut s'agir d'une férie, ou d'une fête dont la notice reste à écrire.",
 		"mainCelebration": "Célébration principale",
 		"otherCelebrations": "Autres célébrations du jour",
 		"noOtherCelebrations": "Aucune autre célébration",

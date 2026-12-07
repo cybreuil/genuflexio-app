@@ -112,6 +112,9 @@ const CelebrationOfTheDay: React.FC = () => {
 		error: calendarError,
 	} = useCalendar();
 
+	// Only used for fallback no description message
+	const is1960 = calendar?.code?.startsWith("ROMAN_1960") ?? false;
+
 	const {
 		celebration,
 		secondaryCelebrations,
@@ -464,7 +467,13 @@ const CelebrationOfTheDay: React.FC = () => {
 											}
 										</ReactMarkdown>
 									) : (
-										<p>{t("celebration.noDescription")}</p>
+										<p>
+											{t(
+												is1960
+													? "celebration.noDescription1960"
+													: "celebration.noDescription",
+											)}
+										</p>
 									)}
 								</motion.div>
 

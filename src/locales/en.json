@@ -67,6 +67,7 @@
 		"noSaint": "No saint associated with this celebration.",
 		"loadingError": "Error loading the celebration.",
 		"noDescription": "No specific description is provided for this celebration. It is a Sunday in Ordinary Time or a weekday, without any commemoration or specific liturgical feature.",
+		"noDescription1960": "No description is available yet for this celebration: the 1960 calendar is still being written. It may be a feria, or a feast whose entry has not been written yet.",
 		"mainCelebration": "Main Celebration",
 		"otherCelebrations": "Other Celebrations of the Day",
 		"noOtherCelebrations": "No Other Celebrations",
